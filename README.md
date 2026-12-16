@@ -16,7 +16,7 @@ Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to y
 
 ## Quickstart
 
-> **Requirements:** A Sinqlo account on the [Studio or Agency plan](https://sinqlo.com/pricing/) (or membership in a Studio/Agency team) with at least one brand kit.
+> **Requirements:** Any Sinqlo account with at least one brand kit. The MCP is on [every plan, Free included](https://sinqlo.com/pricing/): 150 calls a month on Free, 6,000 on Studio, 16,000 on Agency.
 
 ### Claude.ai / Claude Desktop / Claude Mobile (OAuth 2.1)
 
