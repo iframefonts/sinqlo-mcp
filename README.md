@@ -5,10 +5,11 @@
 
 Official setup guide, configuration templates, and Claude Skill for the **[Sinqlo](https://sinqlo.com)** remote Model Context Protocol (MCP) server (`https://mcp.sinqlo.com/mcp`).
 
-Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to your live, lightweight design systems and brand kits in Sinqlo — logo variations, color roles & tokens (CSS/Tailwind/JSON/Hex/RGB/CMYK/Pantone), font stacks, plain-sentence brand rules, and permanent Brand Links — so AI agents stay on brand without guessing hex codes or using outdated logo files.
+Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to your live, lightweight [design systems for AI agents](https://sinqlo.com/) and brand kits in Sinqlo — logo variations, color roles & tokens (CSS/Tailwind/JSON/Hex/RGB/CMYK/Pantone), font stacks, plain-sentence brand rules, and permanent Brand Links — so AI agents stay on brand without guessing hex codes or using outdated logo files.
 
-- **Website:** https://sinqlo.com
-- **Official Docs:** https://sinqlo.com/claude/
+- **Website:** [Sinqlo, design systems for the AI era](https://sinqlo.com/)
+- **Official Docs:** [Claude & MCP setup guide](https://sinqlo.com/claude/)
+- **Background reading:** [What an AI design system is](https://sinqlo.com/blog/ai-design-system/) · [Best MCP servers for designers](https://sinqlo.com/blog/best-mcp-servers-for-designers/)
 - **MCP Endpoint:** `https://mcp.sinqlo.com/mcp` (Streamable HTTP)
 - **Glama Directory:** https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo
 
